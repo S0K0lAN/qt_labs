@@ -1,0 +1,5 @@
+/home/sokolandr/qt_labs/lab2/build/CMakeFiles/lab2.dir
+/home/sokolandr/qt_labs/lab2/build/CMakeFiles/edit_cache.dir
+/home/sokolandr/qt_labs/lab2/build/CMakeFiles/rebuild_cache.dir
+/home/sokolandr/qt_labs/lab2/build/CMakeFiles/lab2_autogen_timestamp_deps.dir
+/home/sokolandr/qt_labs/lab2/build/CMakeFiles/lab2_autogen.dir
